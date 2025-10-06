@@ -1,0 +1,1 @@
+alert('type okay if U like my webSite')
